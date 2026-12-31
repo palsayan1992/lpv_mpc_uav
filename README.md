@@ -84,6 +84,7 @@ The proposed framework consists of the following stages:
 ________________________________________
 📚 Publications
 If this repository is associated with any research publication, please cite the following:
+
 S. Pal and A. K. Deb, "Linear Parameter Varying Model-Based Predictive Trajectory Tracking Control of Quadrotor," 2024 11th International Conference on Signal Processing and Integrated Networks (SPIN), Noida, India, 2024, pp. 193-198, doi: 10.1109/SPIN60856.2024.10511643.
 ________________________________________
 🤝 Contributions
