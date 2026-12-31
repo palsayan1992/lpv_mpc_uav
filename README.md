@@ -8,26 +8,39 @@ This repository contains the implementation of lpv_mpc_uav, developed to address
 Key Features
 
 •	Feature 1: Cascaded control of UAV, inner loop – attitude control and outer loop – position control.
+
 •	Feature 2: Position control – state feedback linearization and attitude control – MPC.
+
 •	Feature 3: F450 Quadrotor dynamics.
+
 •	Feature 4: Choose from five different trajectories.
+
 •	Feature 5: Input plot, State plot, Trajectory plot.
 ________________________________________
 📂 Repository Structure
 
 lpv_mpc_uav/
+
 ├── initial_constants.m/    # F450 Quadrotor parameter and other configuration
+
 ├── LPV_cont_discrete.m/    # Discretized model
+
 ├── MAIN_LPV_MPC_drone.m/   # Main code (run this file)
+
 ├── MPC_simplification/     # MPC configuration
+
 ├── nonlinear_drone_model/  # F450 Quadrotor dynamics
+
 ├── pos_controller.m/       # Position control configuration
+
 ├── trajectory_generator.m/ # Choose from 5 trajectories
+
 ├── README.md               # documentation
 ________________________________________
 ⚙️ Requirements
 
 Software Dependencies
+
 •	Operating System: Ubuntu / Windows / macOS
 •	Programming Language: MATLAB / Python / C++
 •	Framework: ROS / ROS2
@@ -62,9 +75,10 @@ ________________________________________
 
 Metrics
 
-    Algorithm	    Horizon	             RMSE	                  IAE
+    Algorithm	    Horizon	             RMSE	                 IAE
 		                       ϕ(rad)	 θ(rad)  ψ(rad)	 ϕ(rad)  θ(rad)	  ψ(rad)
 LPV-MPC(proposed)	  15	   0.0101	 0.0077	 0.0022	 0.0011	 0.00088  0.000265
+
 	                  10	   0.0106	 0.0082	 0.0026	 0.0015	  0.001	  0.000273
 
 Visualization
