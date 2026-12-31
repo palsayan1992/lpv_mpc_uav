@@ -42,9 +42,13 @@ ________________________________________
 Software Dependencies
 
 •	Operating System: Ubuntu / Windows / macOS
+
 •	Programming Language: MATLAB / Python / C++
+
 •	Framework: ROS / ROS2
+
 •	Simulator: Gazebo
+
 •	Additional Libraries:
 o	Casadi
 o	Cvxgen
@@ -55,7 +59,9 @@ ________________________________________
 🚀 Installation
 
 Clone the Repository
+
 git clone https://github.com/palsayan1992/lpv_mpc_uav.git
+
 cd lpv_mpc_uav
 ________________________________________
 ▶️ Usage
@@ -68,7 +74,9 @@ Clone GitHub repo > Check folder path > Run main source-code
 Configuration
 
 You can modify the configurations in the initial_constants.m directory to specify:
+
 •	Quadrotor parameters, dynamics and Trajectory
+
 •	Position and Attitude control parameters and Weight matrices
 ________________________________________
 📊 Results
@@ -76,7 +84,8 @@ ________________________________________
 Metrics
 
     Algorithm	    Horizon	             RMSE	                 IAE
-		                       ϕ(rad)	 θ(rad)  ψ(rad)	 ϕ(rad)  θ(rad)	  ψ(rad)
+		            (samples)  ϕ(rad)	 θ(rad)  ψ(rad)	 ϕ(rad)  θ(rad)	  ψ(rad)
+							   
 LPV-MPC(proposed)	  15	   0.0101	 0.0077	 0.0022	 0.0011	 0.00088  0.000265
 
 	                  10	   0.0106	 0.0082	 0.0026	 0.0015	  0.001	  0.000273
@@ -101,26 +110,32 @@ If this repository is associated with any research publication, please cite the 
 S. Pal and A. K. Deb, "Linear Parameter Varying Model-Based Predictive Trajectory Tracking Control of Quadrotor," 2024 11th International Conference on Signal Processing and Integrated Networks (SPIN), Noida, India, 2024, pp. 193-198, doi: 10.1109/SPIN60856.2024.10511643.
 ________________________________________
 🤝 Contributions
+
 Contributions, suggestions, and bug reports are welcome.
 
 To contribute:
+
 1.	Fork this repository.
 2.	Create a new feature branch.
 3.	Commit your changes.
 4.	Submit a Pull Request.
 ________________________________________
 🐛 Issues
+
 If you encounter any bugs or have feature requests, please open an issue in the GitHub Issues section.
 ________________________________________
 📜 License
+
 This project is licensed under the MIT License.
 ________________________________________
 👨💻 Author
+
 Sayan Pal
 •	GitHub: @palsayan1992
 •	Email: palsayan.bec@gmail.com
 ________________________________________
 Acknowledgements
+
 We acknowledge the contributions of the open-source community and the developers of the libraries, frameworks, and tools used in this project. If you find this useful, please consider giving it a ⭐ on GitHub.
 ________________________________________
 
