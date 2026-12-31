@@ -2,8 +2,11 @@
 Linear Parameter Varying Model-Based Predictive Trajectory Tracking Control of Quadrotor
 ________________________________________
 📌 Overview
+
 This repository contains the implementation of lpv_mpc_uav, developed to address LPV modeling of a constrained MPC formulation for attitude control of F450 Quadrotor.
+
 Key Features
+
 •	Feature 1: Cascaded control of UAV, inner loop – attitude control and outer loop – position control.
 •	Feature 2: Position control – state feedback linearization and attitude control – MPC.
 •	Feature 3: F450 Quadrotor dynamics.
@@ -11,6 +14,7 @@ Key Features
 •	Feature 5: Input plot, State plot, Trajectory plot.
 ________________________________________
 📂 Repository Structure
+
 lpv_mpc_uav/
 ├── initial_constants.m/    # F450 Quadrotor parameter and other configuration
 ├── LPV_cont_discrete.m/    # Discretized model
@@ -22,6 +26,7 @@ lpv_mpc_uav/
 ├── README.md               # documentation
 ________________________________________
 ⚙️ Requirements
+
 Software Dependencies
 •	Operating System: Ubuntu / Windows / macOS
 •	Programming Language: MATLAB / Python / C++
@@ -30,52 +35,46 @@ Software Dependencies
 •	Additional Libraries:
 o	Casadi
 o	Cvxgen
+
 Hardware Requirements
 •	CPU: i7-10510U @ 1.8 GHz
 ________________________________________
 🚀 Installation
-1. Clone the Repository
+
+Clone the Repository
 git clone https://github.com/palsayan1992/lpv_mpc_uav.git
 cd lpv_mpc_uav
-2. Install Dependencies
-For Python-based projects:
-pip install -r requirements.txt
-For ROS-based projects:
-sudo apt update
-sudo apt install ros-noetic-desktop-full
-Install any additional dependencies as required.
-3. Build the Project
-For a ROS catkin workspace:
-cd ~/catkin_ws
-catkin_make
-source devel/setup.bash
-For other environments, follow the corresponding build instructions.
 ________________________________________
 ▶️ Usage
 Run the Project
+
 For MATLAB-based projects:
+
 Clone GitHub repo > Check folder path > Run main source-code
-For Python-based projects:
-python3 scripts/main.py
-For ROS-based projects:
-roslaunch package_name launch_file.launch
+
 Configuration
+
 You can modify the configurations in the initial_constants.m directory to specify:
 •	Quadrotor parameters, dynamics and Trajectory
 •	Position and Attitude control parameters and Weight matrices
 ________________________________________
 📊 Results
+
 Metrics
-    Algorithm	    Horizon	          RMSE	                    IAE
+
+    Algorithm	    Horizon	             RMSE	                  IAE
 		                       ϕ(rad)	 θ(rad)  ψ(rad)	 ϕ(rad)  θ(rad)	  ψ(rad)
-LPV-MPC(proposed)	  15	   0.0101	 0.0077	 0.0022	 0.0011	 0.00088	0.000265
+LPV-MPC(proposed)	  15	   0.0101	 0.0077	 0.0022	 0.0011	 0.00088  0.000265
 	                  10	   0.0106	 0.0082	 0.0026	 0.0015	  0.001	  0.000273
+
 Visualization
 <img width="1148" height="606" alt="image" src="https://github.com/user-attachments/assets/d67984d7-2b93-4605-b88a-07da8a0393c8" />
 
 ________________________________________
 📖 Methodology
+
 The proposed framework consists of the following stages:
+
 1.	Input Acquisition: Collection of sensor data or input information.
 2.	Processing: Feature extraction, estimation, or perception.
 3.	Algorithm Execution: Implementation of the proposed method.
@@ -89,6 +88,7 @@ S. Pal and A. K. Deb, "Linear Parameter Varying Model-Based Predictive Trajector
 ________________________________________
 🤝 Contributions
 Contributions, suggestions, and bug reports are welcome.
+
 To contribute:
 1.	Fork this repository.
 2.	Create a new feature branch.
